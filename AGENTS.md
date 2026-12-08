@@ -22,7 +22,7 @@ project-*.html          # one detail page per project
 partials/header.html, footer.html   # fetched by main.js (needs a server, not file://)
 assets/css/style.css, assets/js/main.js
 assets/img/gallery/<project-slug>/  # ALL images of a project, one folder each
-assets/img/ (site-wide only: portrait, noise.png unused-but-keep)
+assets/img/ (site-wide only: portrait)
 assets/fonts/, assets/video/, assets/files/Paul_Schlegel_Lebenslauf_{de,en}.pdf  # generated, see below
 README.md
 ```
@@ -173,9 +173,8 @@ tag was removed. The tag group "Team & Zusammenarbeit" is now
   (slug = lowercase, spaces→hyphens). Each card has `data-tags="slug …"`;
   `initTagFilter()` filters by `?tag=` and hides empty sections. Counts on
   `tags.html` are hand-maintained — update when a tag is reused.
-- **Noise texture** `assets/img/noise.png` is unreferenced now; keep it.
-  If a grain is ever needed again, use a real PNG, not an SVG `feTurbulence`
-  data URI (renders black in Chromium).
+- **Noise texture**: if a grain is ever needed, use a real PNG, not an SVG
+  `feTurbulence` data URI (renders black in Chromium).
 
 ## CV PDFs
 
